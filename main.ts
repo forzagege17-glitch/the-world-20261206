@@ -5,8 +5,8 @@
 // a Kyiv missile-strike lead, six secondary panels (Hormuz F-16,
 // the first US military execution since 1961, China's orbital weapons
 // test, the Reko Diq mine siege, Gambia's marble count, Papua unrest)
-// and a markets/sport strip (Nvidia's delayed filing, Ireland's women
-// reaching the World Cup, the Abu Dhabi F1 finale). compose.py draws
+// and a markets/sport strip (Nvidia's delayed filing, Verstappen's
+// Abu Dhabi F1 win, Ireland's women reaching the World Cup). compose.py draws
 // the page from scratch — original vector-style illustration and
 // typography, no photographs — and every headline traces to reporting
 // published on or for 6 December 2026 (sources in README.md).

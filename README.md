@@ -16,9 +16,9 @@ One front page for **Sunday 6 December 2026**, entered for the make.fun bounty "
 - **THE GAMBIA:** "Barrow leads the marble count." Gambians vote by dropping marbles into drums; early results (about 19% reported on Sunday morning) put President Adama Barrow ahead in his bid for a third term. (Partial official results, 6 Dec 2026; The Times; Al Jazeera.)
 - **PAPUA:** "64 dead, 11,000 flee unrest." Riots that began 1 December leave 64 dead and 11,111 displaced; President Prabowo orders an investigation. (ANTARA figures via Indonesian police, 4 Dec 2026; ongoing 6 Dec coverage.)
 - **MARKETS:** "Nvidia delays its results." The chip giant misses its 10-Q deadline, admits "material weaknesses" in its financial controls amid the board's probe of CEO Jensen Huang; shares slide about 8%. (SEC Form 12b-25; The Wall Street Journal; TechCrunch.)
-- **SPORT:** "Ireland women reach the World Cup." A 2–0 win over Poland at the Aviva Stadium (3–0 on aggregate) seals a Brazil 2027 place before a record crowd of 50,549; Formula 1's season finale runs in Abu Dhabi, champion Kimi Antonelli, 20, chasing an 11th win. (The Irish Times; FAI; F1 previews.)
+- **SPORT:** "Verstappen wins Abu Dhabi." Max Verstappen (Red Bull) passes Oscar Piastri (McLaren) on the penultimate lap to win Formula 1's season finale at Yas Marina; world champion Kimi Antonelli (Mercedes) finishes third. Ireland's women beat Poland 2–0 (3–0 on aggregate) to reach the 2027 World Cup in Brazil. (Reuters, 6 Dec 2026; Autosport; The Irish Times; FAI.)
 
-The page was composed on 6 December 2026 (about 13:45 WIB) from reporting available at that time; late-day developments after composition are not shown.
+The page was composed on 6 December 2026 (about 13:45 WIB) and updated the same evening (about 22:15 WIB) with the Abu Dhabi Grand Prix result; every headline traces to reporting published on or for 6 December 2026.
 
 ## Run it
 

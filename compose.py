@@ -423,9 +423,10 @@ def main():
                     "shares slide 8%.",
                     glyph_chip)
     b2 = wide_panel(d, M + half + 26, y, half, "SPORT",
-                    "Ireland women reach the World Cup",
-                    "2–0 over Poland seals Brazil 2027 before a record "
-                    "50,549 crowd. F1 finale in Abu Dhabi.",
+                    "Verstappen wins Abu Dhabi",
+                    "Passes Piastri on the penultimate lap for Red "
+                    "Bull; champion Antonelli third. Ireland women "
+                    "beat Poland 2–0 for Brazil 2027.",
                     glyph_ball)
     d.line([M + half + 13, y, M + half + 13, max(b1, b2)],
            fill=(190, 184, 170), width=1)
